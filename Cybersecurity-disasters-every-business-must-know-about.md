@@ -1,0 +1,26 @@
+The first half of 2017 has been a tumultuous period in terms of cyberattacks. Huge leaks of sensitive data have impacted public utilities, large corporations, intelligence agencies and even political campaigns. Cyber threats are becoming more prevalent and the year so far has evidenced that we must take action to better protect ourselves where possible. Businesses should be aware of recent events in the world of cybersecurity so that they know more about how to protect themselves against, and respond to, potential attacks. Experts at Syntax [IT Support London](http://www.syntax.co.uk/) have created this guide to the key breaches of 2017.
+
+![](https://www.massivealliance.com/wp-content/uploads/cyber-security-disasters.jpg)
+**Shadow Brokers: April 2017**
+The anonymous hacking group known as the Shadow Brokers previously wreaked havoc in 2016 when they claimed to have breached the spy tools of the Equation Group, an operation linked to the NSA. The hackers attempted to auction off stolen data and were also responsible for subsequent leaks in October and November. April 2017 was however their biggest leak to date, with data including more alleged NSA tools. This time, a Windows exploit known as EternalBlue was released, which hackers have since used in significant ransomware attacks. These types of attack have become more extensive since the Shadow Brokers April leak and remain something to watch out for, as new bugs in commercial products could potentially be revealed in future by hacking groups.
+
+**WannaCry: May 2017**
+Just one month later saw the WannaCry attack, a nasty strain of ransomware spread across the globe to impact hundreds of thousands of targets. You’ll likely recognise the name of this ransomware, as it was this attack that temporarily shut down NHS IT systems in the UK. This had a chaotic effect on our hospitals as important medical procedures and appointments were delayed. Thankfully, this ransomware had flaws and experts were able to halt its spread and prevent more damage being done. 
+
+WannaCry’s extensive global reach into several large corporations was in part a result of April’s leaked EternalBlue vulnerability. Though Microsoft had already released a patch for the bug, many institutions hadn’t applied it and were left open to infection. The attack makes clear how important it is for businesses to update their systems regularly, installing patches to keep their files safe.
+
+**Petya: June 2017**
+Shadow Brokers Windows exploits continued to cause damage in June, when another wave of ransomware hit targets around the world. This ransomware infected networks in several countries, impacting large companies in US, Denmark and Russia. Ukraine infrastructure was hit particularly hard as power companies, public transport, airports and even the central bank were disrupted.
+
+**Cloud bleed: February 2017**
+Even before the Shadow Brokers reveal, 2017 had seen some significant cybersecurity threats. In February, internet infrastructure company Cloudflare announced that a bug had caused random leakage of information, potentially including sensitive customer data. The bug was patched on the same day that it was discovered, but the data leakage may have started months previously. 
+
+The leaks were visible through search engines as the data was cached and so was easily accessible to the public. The random leaks would have been difficult to weaponise or monetise effectively, but the exposed data could have caused serious problems had it been more coherent. Around six million customer websites rely on Cloudflare for performance and security services, so they are responsible for keeping a lot of sensitive data safe. The event shows the potential damage a single point of failure could have.
+
+**Wikileaks CIA Vault 7: March 2017**
+In March, WikiLeaks released 8,761 documents which they claimed were stolen from the CIA. The data contained documentation of alleged spying operations and hacking tools, including information on iOS and Android vulnerabilities, Windows bugs, and the ability to use some smart TVs as listening devices. The data dump was named “Vault 7” by WikiLeaks, who have claimed that it reveals the majority of the CIA hacking arsenal. The leaks could cause serious problems for the CIA in terms of its ability to operate effectively and has also had a negative impact on how the organisation is viewed by the public.  
+
+**198 Million Voter Records Exposed: June 2017**
+Perhaps most concerning of all has been Chris Vickery’s discovery of a publicly accessible database that contained personal information for 198 million US voters. The data had been hosted on an Amazon S3 server by data firm Deep Root Analytics, but it had been misconfigured so that some data on the server was accessible to anyone. While this disaster was the result of a mistake rather than a malicious attack, this huge cybersecurity risk shows how vital it is to be incredibly careful when storing data. 
+
+These 2017 cybersecurity events have been chaotic and dangerous, serving as a reminder that businesses must do more to protect their assets.
